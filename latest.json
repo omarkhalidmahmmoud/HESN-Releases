@@ -1,14 +1,32 @@
 {
-  "version": "2.4.0",
+  "version": "2.4.1",
   "edition": "HESN Enterprise V2.4",
-  "build_number": 24,
-  "build_date": "2026.11.28",
-  "updated_at": "2026-11-28 21:15:00",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.4.0/HESN.exe",
-  "sha256": "9ADE915CAF5557AF70CB28B6510896593C1BD1D383F56F0F90F379FE7D9D0750",
-  "file_size_bytes": 47470521,
-  "notes": "حِصْن | HESN Release V2.4.0 - وحدة العهد والعدة الكاملة، صيانة المعدات والجدول الدوري، المزامنة الثنائية مع المخزن، وتقارير الجرد",
+  "build_number": 25,
+  "build_date": "2026.11.29",
+  "updated_at": "2026-11-29 19:08:00",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.4.1/HESN.exe",
+  "sha256": "F5E6545E96C689D502C8C7151B6FB933545B5AD69B49CF6B0D6581A3D2168249",
+  "file_size_bytes": 47485369,
+  "notes": "حِصْن | HESN Release V2.4.1 - إصلاح تعذّر دخول أول أدمن، تخزين البيانات والترخيص في مكان ثابت، حماية الترخيص والـ trial، وهجرة آمنة للبيانات",
   "release_highlights": [
+    {
+      "version": "2.4.1",
+      "date": "2026-11-29",
+      "title_ar": "الإصدار حِصْن V2.4.1 — ثبات البيانات والترخيص وحماية الفترة التجريبية",
+      "title_en": "HESN Enterprise V2.4.1 — Persistent Data Root, License & Trial Protection & Safe Migration",
+      "items_ar": [
+        "إصلاح تعذّر دخول أول حساب أدمن عند التشغيل الأول",
+        "تخزين البيانات والترخيص في مكان ثابت (%LOCALAPPDATA%\\HESN) بدلاً من بجانب ملف التشغيل",
+        "حماية الترخيص والفترة التجريبية بربطها بالـ HWID والريجستري لمنع التصفير عند نقل الملف أو حذف المجلد",
+        "هجرة آمنة وتلقائية للبيانات القديمة باستخدام SQLite Backup API مع التحقق من سلامة القاعدة"
+      ],
+      "items_en": [
+        "Fix first-time admin account login issue on initial setup",
+        "Store application data and license in a fixed user root (%LOCALAPPDATA%\\HESN) independent of EXE location",
+        "Protect license and trial state with HWID-bound Registry synchronization and signature verification",
+        "Safe automatic legacy database migration via SQLite Backup API with integrity verification"
+      ]
+    },
     {
       "version": "2.4.0",
       "date": "2026-11-28",
@@ -124,6 +142,6 @@
       ]
     }
   ],
-  "_manifest_sig": "06B96DE61DF99CD9AA44EF9313CF7AF11D3B29CBC60F5BF2C36FED5BD2F2C640",
-  "_manifest_sig_ed25519": "1953B5372FBB358B780BC9C78177B0A74FF07FDB113D71384E6347585B5BDA39B9D2C6DDEBB87C4760EDCFD6823C71B7CE55DBD251A8271756891F435B69D804"
+  "_manifest_sig": "08A9DA1ED1FF7F7EBF0CD6330B39C4D77728B9904A040645DAB3ED9D086D4DEA",
+  "_manifest_sig_ed25519": "8AD434F5C28AC1BFEEF1AE46FDDD2DCD9569BA6E3C8882C8FC291ED40A958670C03F3A0C242EF6B3C56E99BDD06AE06FD1F4A2C1E3EA60EEB6B66446F1AA090F"
 }
