@@ -134,10 +134,10 @@
 
     <div class="download-card">
       <div class="meta">
-        <strong id="ver-label">HESN Enterprise V2.0</strong>
+        <strong id="ver-label">حِصْن | HESN v2.5.1</strong>
         <span id="build-label">جاري تحميل بيانات أحدث إصدار...</span>
       </div>
-      <a id="download-btn" class="btn-download" href="#">تحميل HESN.exe للويندوز</a>
+      <a id="download-btn" class="btn-download" href="https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.1/HESN_Setup_v2.5.1.exe">تحميل HESN_Setup_v2.5.1.exe للويندوز</a>
     </div>
 
     <div class="section-title">ملاحظات الإصدار</div>
@@ -167,6 +167,8 @@
         document.getElementById('build-label').textContent = `رقم البناء #${d.build_number || ''} • تاريخ ${d.build_date || ''}${mb}`;
         const btn = document.getElementById('download-btn');
         if (d.download_url) btn.href = d.download_url;
+        const assetName = d.installer_filename || (d.version ? `HESN_Setup_v${d.version}.exe` : 'HESN_Setup_v2.5.1.exe');
+        btn.textContent = `تحميل ${assetName} للويندوز`;
         if (d.notes) document.getElementById('release-notes').textContent = d.notes;
         document.getElementById('sha-box').textContent = d.sha256 ? `SHA-256: ${d.sha256}` : 'سيتم عرض البصمة عند رفع الإصدار.';
       })

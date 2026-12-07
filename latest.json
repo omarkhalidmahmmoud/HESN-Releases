@@ -1,14 +1,32 @@
 {
-  "version": "2.4.2",
-  "edition": "HESN Enterprise V2.4",
-  "build_number": 26,
-  "build_date": "2026.11.30",
-  "updated_at": "2026-11-30 19:28:45",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.4.2/HESN.exe",
-  "sha256": "C2F118D34F5C87FC244ACBCEF37A5E819D480142AC8095F8FC5D23189A3B8DFE",
-  "file_size_bytes": 47484505,
-  "notes": "حِصْن | HESN Release V2.4.1 - إصلاح تعذّر دخول أول أدمن، تخزين البيانات والترخيص في مكان ثابت، حماية الترخيص والـ trial، وهجرة آمنة للبيانات",
+  "version": "2.5.1",
+  "edition": "HESN Enterprise V2.5",
+  "build_number": 27,
+  "build_date": "2026.12.07",
+  "updated_at": "2026-12-07 21:40:00",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.1/HESN_Setup_v2.5.1.exe",
+  "installer": true,
+  "installer_filename": "HESN_Setup_v2.5.1.exe",
+  "sha256": "819CC91C62FEA982896B71F942E55ED45221DBADBADDCACEBA227E346C14D2D7",
+  "file_size_bytes": 37020547,
+  "notes": "حِصْن | HESN Release V2.5.1 - حزمة التثبيت الرسمية في Program Files (onedir + Inno Setup) مع التحديث الصامت التلقائي والتحقق الكامل ببصمة SHA-256",
   "release_highlights": [
+    {
+      "version": "2.5.1",
+      "date": "2026-12-07",
+      "title_ar": "الإصدار حِصْن V2.5.1 — المثبّت الرسمي والتحديث الصامت المتكامل",
+      "title_en": "HESN Enterprise V2.5.1 — Official Windows Installer & Silent Auto-Updater",
+      "items_ar": [
+        "الانتقال إلى حزمة التثبيت الرسمية السريعة (onedir + Inno Setup) داخل Program Files\\HESN",
+        "تحديث تلقائي صامت يشغّل ملف المثبّت الرسمي بعد النسخ الاحتياطي والتحقق من بصمة SHA-256 ويعيد تشغيل النظام تلقائياً",
+        "معالجة واضحة عند إلغاء نافذة صلاحيات المسؤول (UAC) دون تعليق مع الحفاظ على التوافق العكسي"
+      ],
+      "items_en": [
+        "Shipped fast onedir build packaged with the official Inno Setup installer into Program Files\\HESN",
+        "Silent online updater runs the verified Setup installer after backing up the database and relaunches HESN automatically",
+        "Clear status reporting if UAC elevation is cancelled with full backward compatibility"
+      ]
+    },
     {
       "version": "2.4.2",
       "date": "2026-11-30",
@@ -156,6 +174,6 @@
       ]
     }
   ],
-  "_manifest_sig": "014D94370A211EBB013679C4BDEA584C49B19D3F28AD171E173CA580246A0AEC",
-  "_manifest_sig_ed25519": "405229713B9EC7BD6243C5A06D59913E8772840EDC21D6B18E62CD6D291DB584FC4134D10D878FCCD1315135FC36ECC4821FA4B60A0FEC6C43369B7E9B39520A"
+  "_manifest_sig": "BC61182552FCAB00222423BFC7536AFC877C960E951637FB01D3A8E3A5DCACF4",
+  "_manifest_sig_ed25519": "FE69647F1A651DED75623DEC59D22D5BE6FD44F72FB1F4A9218EEEF3E2258703C3D95C5A9DC4A7CA350293A40668DBA82F2934804543800E036A8E4D28F38B0E"
 }
