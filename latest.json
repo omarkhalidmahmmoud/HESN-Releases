@@ -1,15 +1,15 @@
 {
-  "version": "2.5.1",
+  "version": "2.5.2",
   "edition": "HESN Enterprise V2.5",
-  "build_number": 27,
-  "build_date": "2026.12.07",
-  "updated_at": "2026-12-07 21:40:00",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.1/HESN_Setup_v2.5.1.exe",
+  "build_number": 28,
+  "build_date": "2026.12.11",
+  "updated_at": "2026-12-11 18:33:51",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.2/HESN_Setup_v2.5.2.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v2.5.1.exe",
-  "sha256": "819CC91C62FEA982896B71F942E55ED45221DBADBADDCACEBA227E346C14D2D7",
-  "file_size_bytes": 37020547,
-  "notes": "حِصْن | HESN Release V2.5.1 - حزمة التثبيت الرسمية في Program Files (onedir + Inno Setup) مع التحديث الصامت التلقائي والتحقق الكامل ببصمة SHA-256",
+  "installer_filename": "HESN_Setup_v2.5.2.exe",
+  "sha256": "95DFEEDC555CCCCCA70BA27DBDB30474D6A7F22405580598FF1514624CB0F57B",
+  "file_size_bytes": 37010225,
+  "notes": "حِصْن | HESN Release V2.5.2 - إصلاحات سرعة الحفظ والقراءة والطباعة والخزينة والرواتب وبوابة العملاء وحد سلفة بوابة الموظفين",
   "release_highlights": [
     {
       "version": "2.5.1",
@@ -174,6 +174,6 @@
       ]
     }
   ],
-  "_manifest_sig": "BC61182552FCAB00222423BFC7536AFC877C960E951637FB01D3A8E3A5DCACF4",
-  "_manifest_sig_ed25519": "FE69647F1A651DED75623DEC59D22D5BE6FD44F72FB1F4A9218EEEF3E2258703C3D95C5A9DC4A7CA350293A40668DBA82F2934804543800E036A8E4D28F38B0E"
+  "_manifest_sig": "39C6197B686BB402469128129965B11EDC15C27CA41F9260A7491FF68BAC2909",
+  "_manifest_sig_ed25519": "90C418C8E56C17044FAD024D58E3849B70422468223C400BDE816B0EF00E570E0258F01AAF6C2F30AE5789F3A98C896CEB46A4AACAE2630F9BBF9D9E999FC000"
 }
