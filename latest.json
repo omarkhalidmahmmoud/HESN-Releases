@@ -1,16 +1,40 @@
 {
-  "version": "2.5.3",
+  "version": "2.5.4",
   "edition": "HESN Enterprise V2.5",
-  "build_number": 29,
-  "build_date": "2026.12.12",
-  "updated_at": "2026-12-12 22:09:08",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.3/HESN_Setup_v2.5.3.exe",
+  "build_number": 30,
+  "build_date": "2026.12.14",
+  "updated_at": "2026-12-14 22:42:54",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.4/HESN_Setup_v2.5.4.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v2.5.3.exe",
-  "sha256": "274B84F82EF1CA02AD23BCA53C4CD99479E0D11D7614DB676F44E00A04C61899",
-  "file_size_bytes": 37144451,
-  "notes": "حِصْن | HESN Release V2.5.3 - استرجاع حسابات النسخ الاحتياطية القديمة وتصفير الخزينة وإصلاحات الطباعة والبحث وبوابة العملاء",
+  "installer_filename": "HESN_Setup_v2.5.4.exe",
+  "sha256": "607AE711C5E61A9B57364CBEB389538917297556C579CD337AB29609380AD353",
+  "file_size_bytes": 37166270,
+  "notes": "حِصْن | HESN Release V2.5.4 - إصلاحات السلف والرواتب: خصم جزئي حقيقي، حساب فترة واحد، ومعادلة راتب واحدة",
   "release_highlights": [
+    {
+      "version": "2.5.4",
+      "date": "2026-12-14",
+      "title_ar": "الإصدار حِصْن V2.5.4: سلف ورواتب مظبوطة",
+      "title_en": "HESN Enterprise V2.5.4: Advances and Payroll Correctness",
+      "items_ar": [
+        "فتح شاشة السلف مش بيمسح السلف المسددة أو المخصومة من قاعدة البيانات خلاص",
+        "تعريف واحد للسلفة المفتوحة في كل الشاشات والحسابات، بدل خمس تعريفات متعارضة",
+        "الخصم الجزئي بيسدد أقدم السلف بالترتيب ويحفظ الباقي كمبلغ متبقي، ومش بيرفض الخصم ومش بيحسبه مرتين",
+        "ملخص بوابة الموظف بقى بيستخدم نفس حساب الرواتب بالظبط، فالأرقام بتتفق مع شاشة الرواتب",
+        "كل فترة راتب بتحفظ المستحق والمخصوم والمدفوع والباقي، والمدفوع قبل كده جوه نفس الفترة بيتخصم، والمتبقي من الفترة اللي قبلها بيتنقل كسطر لوحده",
+        "الصرف اللي من غير كاش مش بيتسجل مدفوع، والحالة بقت بتتحدد من الفلوس اللي فضلت مش من وجود سجل",
+        "معادلة راتب واحدة موثقة، والأساس (أيام فعلية أو راتب تعاقد) مكتوب صريح لكل شاشة"
+      ],
+      "items_en": [
+        "Opening the advances screen no longer deletes settled or deducted advances from the database",
+        "One definition of an open advance across every screen and calculation, instead of five disagreeing ones",
+        "A partial deduction settles the oldest advances in order and keeps the remainder as outstanding, instead of refusing the deduction or counting it twice",
+        "The employee portal summary now uses the same payroll calculation, so its numbers agree with the payroll screen",
+        "Every payroll period stores what it earned, deducted, paid and still owes; amounts already paid inside the period are subtracted, and the previous period's remainder carries as its own line",
+        "A settlement that disbursed no cash is no longer recorded as paid, and the status comes from the money still owed rather than from a record existing",
+        "One documented pay formula, with the basis (actual days or contract salary) stated explicitly per screen"
+      ]
+    },
     {
       "version": "2.5.3",
       "date": "2026-12-14",
@@ -20,6 +44,7 @@
         "استيراد نسخة احتياطية قديمة فيها users أو dashboardUsers أو formUsers بقى بيحفظ الحسابات القديمة وينقلها لجدول الموظفين في نفس العملية، فالأدمن القديم يدخل عادي بعد الاسترجاع من غير شاشة FIRST_ADMIN_SETUP_REQUIRED",
         "الحسابات القديمة اللي كانت مخزّنة جوه _extras بتتنقل كمان، بما فيها الأسماء العربية و amsc_/wms_، ولو الترحيل فشل الاسترجاع نفسه مش بيرجع للورا",
         "تصفير الدورة المالية بقى بيتحفظ فعلاً في قاعدة البيانات: الخزينة بتتصفر، وأرشيف الحركات القديمة بيتحفظ، وبطاقات الخزائن بتقرأ صفر بعد التصفير، ولو الحفظ اترفض البرنامج بيقول الحقيقة ويرجّع الخزينة زي ما كانت",
+        "الدورة الجديدة بعد التصفير بتبدأ من صفر، ورصيد الإقفال بيتحفظ في previousCycleClosingBalance للرجوع له",
         "إيصال 80 مم الحراري بقى بيدخل في عرض الورق ويلف صح بدل ما يتقطع ويكمل على صفحة تانية",
         "خيار طباعة صفحة واحدة أو صفحات متتابعة لكل مستند على حدة، ومعاينة حقيقية بتطبّق نفس الإعداد",
         "قائمة البحث العام بقت تفتح فوق الصفحة كلها مش متقطوعة، وبتتقفل بـEscape أو بالتمرير",
@@ -32,6 +57,7 @@
         "Restoring an old backup that carries users, dashboardUsers or formUsers now keeps those accounts and migrates them into employees in the same transaction, so the old admin can log in right after the restore without FIRST_ADMIN_SETUP_REQUIRED",
         "Legacy accounts stored inside _extras migrate too, including the Arabic and amsc_/wms_ aliases, and a failed migration no longer rolls the restore back",
         "The treasury cycle reset now really persists: the ledger zeroes, the old movements are archived, the safe cards read zero afterwards, and a refused save reports the real error and puts the treasury back",
+        "After a reset the new cycle starts from zero, and the closing balance is kept as previousCycleClosingBalance for reference",
         "80mm thermal receipts now fit the paper width and wrap instead of being cut off and spilling onto a second page",
         "Per-document choice between fitting a printout on one page and letting it flow across pages, with the live preview applying the same setting",
         "The global search results list now opens above the page instead of being clipped, and closes on Escape or scroll",
@@ -204,6 +230,6 @@
       ]
     }
   ],
-  "_manifest_sig": "7CF551BB8D2703A414698A8D0FFBE284E2B1583E28DB3B78BD32864A3C400A01",
-  "_manifest_sig_ed25519": "6F6E572F82682CC999EFC75BF719A0E7BD68E8E0E913A23683944EB923F7738AD5681ECE9D8AA2A8D44B45AB7A7774865F99B04A5C16D373CF68191322F7B206"
+  "_manifest_sig": "8F5F876094F952B9E40D95E5A895C2364C003FAFE9B742FF5C17F8CE056BF5F3",
+  "_manifest_sig_ed25519": "7BB30342E1EFB33AA2051E424B74F71F9BCFC0C4303AB026B420EB84FC4131ECE8DD2B3D0565A8F45619C2B69FC9ACD0A652D556543C40F1BB40113D4F031200"
 }
