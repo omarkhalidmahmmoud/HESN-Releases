@@ -1,16 +1,34 @@
 {
-  "version": "2.5.4",
-  "edition": "HESN Enterprise V2.5",
-  "build_number": 30,
-  "build_date": "2026.12.14",
-  "updated_at": "2026-12-14 22:42:54",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v2.5.4/HESN_Setup_v2.5.4.exe",
+  "version": "3.0.0",
+  "edition": "HESN Enterprise V3.0",
+  "build_number": 31,
+  "build_date": "2026.12.20",
+  "updated_at": "2026-12-20 02:14:19",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.0/HESN_Setup_v3.0.0.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v2.5.4.exe",
-  "sha256": "607AE711C5E61A9B57364CBEB389538917297556C579CD337AB29609380AD353",
-  "file_size_bytes": 37166270,
-  "notes": "حِصْن | HESN Release V2.5.4 - إصلاحات السلف والرواتب: خصم جزئي حقيقي، حساب فترة واحد، ومعادلة راتب واحدة",
+  "installer_filename": "HESN_Setup_v3.0.0.exe",
+  "sha256": "43BE8C25DEFEC13B2A100357F75BA2071ABF495398CE498BFEA20B8786CF813F",
+  "file_size_bytes": 38151717,
+  "notes": "حِصْن | HESN Release V3.0.0 - تقرير الفحص الفني الجديد (152 بند في 5 صفحات)، مطابقة الخزينة، وتحديثات الأمان والإعدادات",
   "release_highlights": [
+    {
+      "version": "3.0.0",
+      "date": "2026-12-20",
+      "title_ar": "الإصدار حِصْن V3.0.0: تقرير الفحص الفني 152 بنداً ومطابقة الخزينة",
+      "title_en": "HESN Enterprise V3.0.0: 152-Point Inspection Report & Treasury Reconciliation",
+      "items_ar": [
+        "تقرير الفحص الفني الجديد: 152 بنداً، كل بند باختياراته وتصنيف الدهان والاتجاه يمين/شمال، وملاحظات في أول التقرير، وطباعة منظمة في 5 صفحات كحد أقصى",
+        "بيانات المركز واللوجو والخاتم واسم مهندس الفحص تُسحب تلقائياً من الإعدادات",
+        "شاشة مطابقة الخزينة مع تصدير Excel/CSV",
+        "عدّاد الحسابات التي لا تزال على كلمة المرور القديمة داخل الإعدادات"
+      ],
+      "items_en": [
+        "New 152-point technical inspection report with per-item options, paint classification, left/right labeling, header notes, and clean printing capped at 5 pages",
+        "Workshop details, logo, stamp, and inspection engineer name loaded automatically from Settings",
+        "Treasury reconciliation report screen with Excel/CSV export",
+        "Counter in Settings showing accounts still using legacy password format"
+      ]
+    },
     {
       "version": "2.5.4",
       "date": "2026-12-14",
@@ -230,6 +248,6 @@
       ]
     }
   ],
-  "_manifest_sig": "8F5F876094F952B9E40D95E5A895C2364C003FAFE9B742FF5C17F8CE056BF5F3",
-  "_manifest_sig_ed25519": "7BB30342E1EFB33AA2051E424B74F71F9BCFC0C4303AB026B420EB84FC4131ECE8DD2B3D0565A8F45619C2B69FC9ACD0A652D556543C40F1BB40113D4F031200"
+  "_manifest_sig": "1085C043E41B095CC1EBDCA6591B98C2ECD3C92C6CB5E45B9DED93CB304C1A85",
+  "_manifest_sig_ed25519": "3174A7A2A5BDD5E7DB6B3FBE935A7FFCBB4029A935F2C357C8C21E9B902B90AB3A2AA873A6C951C79E9FA8671D19A67A9D3992FF60D7947A47AF9848651B2909"
 }
