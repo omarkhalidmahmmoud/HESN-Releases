@@ -1,16 +1,34 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "edition": "HESN Enterprise V3.0",
-  "build_number": 31,
-  "build_date": "2026.12.20",
-  "updated_at": "2026-12-20 02:14:19",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.0/HESN_Setup_v3.0.0.exe",
+  "build_number": 32,
+  "build_date": "2026.12.21",
+  "updated_at": "2026-12-21 23:17:41",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.1/HESN_Setup_v3.0.1.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v3.0.0.exe",
-  "sha256": "43BE8C25DEFEC13B2A100357F75BA2071ABF495398CE498BFEA20B8786CF813F",
-  "file_size_bytes": 38151717,
-  "notes": "حِصْن | HESN Release V3.0.0 - تقرير الفحص الفني الجديد (152 بند في 5 صفحات)، مطابقة الخزينة، وتحديثات الأمان والإعدادات",
+  "installer_filename": "HESN_Setup_v3.0.1.exe",
+  "sha256": "2EB60E795F8A476836903E07B7179125D9B4085305EF39573495715878D3C1BC",
+  "file_size_bytes": 38177588,
+  "notes": "حِصْن | HESN Release V3.0.1 - توحيد رصيد التجار مع كشف الحساب وتصحيح التحديث التلقائي وواجهة مرتجع المشتريات",
   "release_highlights": [
+    {
+      "version": "3.0.1",
+      "date": "2026-12-21",
+      "title_ar": "الإصدار حِصْن V3.0.1: تطابق رصيد التجار والتحديث التلقائي",
+      "title_en": "HESN Enterprise V3.0.1: Supplier Balance Sync & Auto-Update Fix",
+      "items_ar": [
+        "توحيد رصيد الموردين في شاشة التجار ليُقرأ مباشرة من كشف حساب السيرفر مع تنبيه واضح في حالة العرض التقديري أوفرلاين",
+        "عدم احتساب أنواع الدفع غير المعروفة كمدفوعات وإظهارها بوضوح في تفاصيل الحساب",
+        "تحسين بوب-أب مرتجع المشتريات وتنسيق لوحة التنقل السريع في الشاشة الرئيسية",
+        "تحديث ملفات الإصدار والمزامنة التلقائية لتطابق حزمة التثبيت الرسمية بالكامل"
+      ],
+      "items_en": [
+        "Unified supplier balance in Merchants view to read directly from the server ledger closingBalance with explicit fallback badge when offline",
+        "Excluded unknown payment types from paid totals and surfaced them clearly for review",
+        "Refined Purchase Return popup layout and compacted Home screen quick navigation grid",
+        "Re-issued signed update manifest strictly matched to the published v3.0.1 Setup installer"
+      ]
+    },
     {
       "version": "3.0.0",
       "date": "2026-12-20",
@@ -248,6 +266,6 @@
       ]
     }
   ],
-  "_manifest_sig": "1085C043E41B095CC1EBDCA6591B98C2ECD3C92C6CB5E45B9DED93CB304C1A85",
-  "_manifest_sig_ed25519": "3174A7A2A5BDD5E7DB6B3FBE935A7FFCBB4029A935F2C357C8C21E9B902B90AB3A2AA873A6C951C79E9FA8671D19A67A9D3992FF60D7947A47AF9848651B2909"
+  "_manifest_sig": "B9C5967F6C04EFFDED854F64C4FC0C770CFC4655C50651C3F6179563878A4DC0",
+  "_manifest_sig_ed25519": "5A0603891D9B590370A2256EDFBB544EA6247BEB51C07CA6CC42E0E02E55D1869147585BC71D70C2B1534225EB3C1E07C7850F0C2CC18F60096D202D8A530F0B"
 }
