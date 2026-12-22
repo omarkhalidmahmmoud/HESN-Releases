@@ -1,16 +1,38 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "edition": "HESN Enterprise V3.0",
-  "build_number": 32,
-  "build_date": "2026.12.21",
-  "updated_at": "2026-12-21 23:17:41",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.1/HESN_Setup_v3.0.1.exe",
+  "build_number": 33,
+  "build_date": "2026.12.22",
+  "updated_at": "2026-12-22 01:58:49",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.2/HESN_Setup_v3.0.2.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v3.0.1.exe",
-  "sha256": "2EB60E795F8A476836903E07B7179125D9B4085305EF39573495715878D3C1BC",
-  "file_size_bytes": 38177588,
-  "notes": "حِصْن | HESN Release V3.0.1 - توحيد رصيد التجار مع كشف الحساب وتصحيح التحديث التلقائي وواجهة مرتجع المشتريات",
+  "installer_filename": "HESN_Setup_v3.0.2.exe",
+  "sha256": "AEA7CC09702B05BAF125112C3EAB1FFCA7EAD42BFAD71BB086DFC5A7374B20E7",
+  "file_size_bytes": 38200974,
+  "notes": "حِصْن | HESN Release V3.0.2 - تصحيح الصلاحيات وتحصيل العملاء والطباعة الحرارية 58/80/85مم وتوحيد صف المورد وواتساب الفاتورة",
   "release_highlights": [
+    {
+      "version": "3.0.2",
+      "date": "2026-12-22",
+      "title_ar": "الإصدار حِصْن V3.0.2: الصلاحيات، التحصيل، الطباعة الحرارية 58/80/85، وتوحيد صف المورد",
+      "title_en": "HESN Enterprise V3.0.2: Permissions, Customer Collect, Thermal 58/80/85 & Unified Supplier Row",
+      "items_ar": [
+        "تصحيح تطبيع الصلاحيات ليكون أقل صلاحية افتراضياً وحصر البرنامج الرئيسي للمدير العام فقط مع حماية عمليات الكتابة وإلغاء ?token= من الرابط",
+        "إصلاح التحصيل من داخل حساب العميل وتحديث كاش العملاء فوراً وربط سند التحصيل بالفاتورة المستحقة في جميع المسارات",
+        "تحديث كارت الاستقبال ليطبع ويعرض الحقول الأساسية الثمانية فقط وإصلاح هوامش تقرير الوردية وتوحيد قوالب الطباعة الحرارية 58/80/85 مم",
+        "حفظ تصدير إكسل المخزن مع فتح مجلده وإزالة زر فحص التكرار اليدوي وإصلاح قائمة أدوات الخزينة واستبدال جدول الرواتب بأيقونات موظفين مع تفاصيل قابلة للتوسيع",
+        "توحيد مصدر أعمدة المورد (المشتريات والمدفوع والمحصّل والرصيد) من كشف السيرفر مع تحديد سقف طلبين متوازيين للتحميل المسبق",
+        "إضافة زر واتساب العميل برسالة فاتورة جاهزة وأيقونة حفظ الفاتورة PDF وفتح مجلدها في شاشة الفاتورة وكارت العميل"
+      ],
+      "items_en": [
+        "Hardened role normalization to fail closed to staff, restricted desktop app login to admin, removed ?token= query auth, and guarded write endpoints",
+        "Fixed customer debt collection cache invalidation and linked debt transactions to matching invoice(s) across both collection paths",
+        "Updated job card print & screen layout to the 8 core fields, fixed shift report side margins, and added centralized 58/80/85mm thermal receipt templates",
+        "Inventory Excel export now saves and opens its folder, removed manual duplicate check button while keeping auto-heal, floated treasury menu above sidebar, and replaced payroll table with compact employee icon cards",
+        "Unified supplier row columns with server ledger cache, marked fallback columns clearly, and capped prefetch concurrency to 2",
+        "Added customer WhatsApp invoice button and PDF save-and-reveal action on both invoice screen and customer rows"
+      ]
+    },
     {
       "version": "3.0.1",
       "date": "2026-12-21",
@@ -266,6 +288,6 @@
       ]
     }
   ],
-  "_manifest_sig": "B9C5967F6C04EFFDED854F64C4FC0C770CFC4655C50651C3F6179563878A4DC0",
-  "_manifest_sig_ed25519": "5A0603891D9B590370A2256EDFBB544EA6247BEB51C07CA6CC42E0E02E55D1869147585BC71D70C2B1534225EB3C1E07C7850F0C2CC18F60096D202D8A530F0B"
+  "_manifest_sig": "DEAC2F3326518021D00A62D138C02732CB60B821B8659A8BD54640559549BE68",
+  "_manifest_sig_ed25519": "B32E44700150078BAF0240AD4ACB0605A6DAFE4CC752D0CEFF8CE41592092E78797C5D80EF903EB7FAB2D3A9DF1E254305723B06AE64E60BF0A882224159D40E"
 }
