@@ -1,16 +1,34 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "edition": "HESN Enterprise V3.0",
-  "build_number": 33,
+  "build_number": 34,
   "build_date": "2026.12.22",
-  "updated_at": "2026-12-22 01:58:49",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.2/HESN_Setup_v3.0.2.exe",
+  "updated_at": "2026-12-22 09:43:32",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.3/HESN_Setup_v3.0.3.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v3.0.2.exe",
-  "sha256": "AEA7CC09702B05BAF125112C3EAB1FFCA7EAD42BFAD71BB086DFC5A7374B20E7",
-  "file_size_bytes": 38200974,
-  "notes": "حِصْن | HESN Release V3.0.2 - تصحيح الصلاحيات وتحصيل العملاء والطباعة الحرارية 58/80/85مم وتوحيد صف المورد وواتساب الفاتورة",
+  "installer_filename": "HESN_Setup_v3.0.3.exe",
+  "sha256": "56AE722487CA2537549F1A26CADE68CD8F7F84D4DF5BACBB3386BE4387C2EE19",
+  "file_size_bytes": 38237156,
+  "notes": "حِصْن | HESN Release V3.0.3 - صلاحيات الصفحات لكل حساب مع 3 قوالب جاهزة وحماية 10 مسارات GET، وقالب بون حراري مستقل (58/80/85مم)، وتحسين طباعة الفاتورة والرواتب وكارت الاستقبال",
   "release_highlights": [
+    {
+      "version": "3.0.3",
+      "date": "2026-12-22",
+      "title_ar": "الإصدار حِصْن V3.0.3: صلاحيات الصفحات لكل حساب، بون حراري مستقل، وتحسين طباعة A4",
+      "title_en": "HESN Enterprise V3.0.3: Per-Account Desktop Page Permissions, Independent Thermal Receipts & Crisp A4 Printing",
+      "items_ar": [
+        "نظام صلاحيات صفحات لكل حساب من شاشة إدارة المستخدمين مع 3 قوالب جاهزة بضغطة واحدة (محاسب، أمين مخزن، موظف) وحصر كل حساب على صفحاته المسموحة فقط مع إبقاء المدير العام بصلاحيات كاملة",
+        "تأمين 10 مسارات قراءة (GET API) على الخادم (العهد والتقارير، وسائط كروت الاستقبال، تنبيهات المؤشرات، وسجل السيارة) لمنع الوصول غير المصرح به وإرجاع 403",
+        "تصميم قالب بون حراري مستقل (58 / 80 / 85 مم) لجميع المستندات بأعمدة مختصرة وخطوط ثابتة من مكان واحد دون قص نصوص أو كسر أرقام على سطرين",
+        "تعديل طباعة الفاتورة A4 وإيصال الرواتب الأسبوعي لعناوين أفقية مقروءة وأرقام واضحة ومحاذاة مظبوطة، وإزالة رسمة السيارة من كارت الاستقبال وتوسيع جدول الشكاوى والأعمال مع الإبقاء على الحقول الثمانية"
+      ],
+      "items_en": [
+        "Per-account desktop page checklist in Users management with 3 one-click presets (Accountant, Storekeeper, Employee), showing only assigned pages per account while keeping Admin unrestricted",
+        "Enforced server-side page/permission guards (HTTP 403) across 10 GET API routes (assets, custody reports, jobcard media, dashboard alerts, and vehicle history)",
+        "Introduced an independent compact thermal receipt template (58 / 80 / 85mm) for all printable documents with centralized typography, 3-column compact tables, and non-wrapping numbers",
+        "Refined A4 Invoice and Weekly Salary Receipt tables for horizontal labels and single-line values, and removed the side car diagram from Job Card print to expand the Work Order tasks table while keeping the 8 core fields"
+      ]
+    },
     {
       "version": "3.0.2",
       "date": "2026-12-22",
@@ -288,6 +306,6 @@
       ]
     }
   ],
-  "_manifest_sig": "DEAC2F3326518021D00A62D138C02732CB60B821B8659A8BD54640559549BE68",
-  "_manifest_sig_ed25519": "B32E44700150078BAF0240AD4ACB0605A6DAFE4CC752D0CEFF8CE41592092E78797C5D80EF903EB7FAB2D3A9DF1E254305723B06AE64E60BF0A882224159D40E"
+  "_manifest_sig": "DFAFFF36F0A21F6D75C841B07626136F68CF8DC9BDD60B139ED414C538DFF3A4",
+  "_manifest_sig_ed25519": "F1992790A289550B8232683C53462746ED0A5A6C88175DAA8FD9160B6E61D98A3C0BD52C2AF6F8485ABB8B03E3230CE32F1E103AC9F379A87107ED771EA08A0C"
 }
