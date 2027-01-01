@@ -1,16 +1,34 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "edition": "HESN Enterprise V3.0",
-  "build_number": 35,
-  "build_date": "2026.12.24",
-  "updated_at": "2026-12-24 15:36:17",
-  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.4/HESN_Setup_v3.0.4.exe",
+  "build_number": 36,
+  "build_date": "2027.01.01",
+  "updated_at": "2027-01-01 11:17:34",
+  "download_url": "https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/download/v3.0.5/HESN_Setup_v3.0.5.exe",
   "installer": true,
-  "installer_filename": "HESN_Setup_v3.0.4.exe",
-  "sha256": "DF2F1BD27616B6AB9BA03A514A907B0D2585EE188D82371CC41209825618F74F",
-  "file_size_bytes": 38275461,
+  "installer_filename": "HESN_Setup_v3.0.5.exe",
+  "sha256": "FE4DE6AEAF301F2BE6AEC56138B75348ECFB75C9DC3296A6339219AA0AB9C276",
+  "file_size_bytes": 38306071,
   "notes": "حِصْن | HESN Release V3.0.4 - تحديث 3.0.4",
   "release_highlights": [
+    {
+      "version": "3.0.5",
+      "date": "2027-01-01",
+      "title_ar": "حصن 3.0.5 — استجابة أسرع وإصلاحات",
+      "title_en": "Hisn 3.0.5 — faster response and fixes",
+      "items_ar": [
+        "التطبيق ما بيتجمّدش وقت التقارير وتصدير Excel وطباعة PDF وتشغيل المسارات الأونلاين.",
+        "زر «البحث عن تحديثات» بيقرأ من الشبكة على طول.",
+        "الأدمن مش بيتطلب منه باسوورد عند التعديل — الباسوورد باقي للتصفير والمسح فقط.",
+        "تعديل حركة خزنة مرتبطة بسلفة بقى بيتحفظ بدل ما يضيع."
+      ],
+      "items_en": [
+        "The app no longer freezes during reports, Excel export, PDF printing or starting online routes.",
+        "The check-for-updates button always reads from the network.",
+        "Admins are no longer asked for a password when editing; it stays for treasury reset and wipe only.",
+        "Editing a treasury movement linked to an advance now saves instead of being lost."
+      ]
+    },
     {
       "version": "3.0.4",
       "date": "2026-12-24",
@@ -386,6 +404,6 @@
       ]
     }
   ],
-  "_manifest_sig": "11E03A38EA36567A63F51B18C10AC04EABB97C3ABA561E3FBFCC35805CDEA789",
-  "_manifest_sig_ed25519": "8678E7AAB44F2CD834796E8CDC78A94ED32D3BBEC22B146AA1FB005B03F912271A338E96C3CF64917D0ECA3F4A1E9001D7911B7D25ACB50BAA8118D7D022EC04"
+  "_manifest_sig": "591BB3CEE7DBD0131FD0CBC9F75ABFCE6BFF695D1904782C5291F316A918A3AB",
+  "_manifest_sig_ed25519": "7D49AB0E36418915381999A375BD99F2E6E0AC638ABA1B57B2962844AA8A32D46EA98B7FC0BB3C2BD211FD847817F54771F30559BD241C4D9F0A2BDF6BA47806"
 }
